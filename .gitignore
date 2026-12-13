@@ -1,0 +1,29 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Workspace members share the root pubspec.lock; never publish a member lockfile
+packages/*/pubspec.lock
+example/pubspec.lock
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# Generated platform artifacts
+example/android/.gradle/
+example/ios/Pods/
+example/macos/Pods/
+example/linux/flutter/ephemeral/
+example/windows/flutter/ephemeral/
+**/Flutter/ephemeral/
+
+# Local CEF downloads (webview_cef)
+**/third/cef/

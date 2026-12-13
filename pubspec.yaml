@@ -1,0 +1,10 @@
+name: video_player_workspace
+publish_to: none
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.27.0"
+
+workspace:
+  - packages/copper_player
+  - packages/copper_player_cef
+  - example

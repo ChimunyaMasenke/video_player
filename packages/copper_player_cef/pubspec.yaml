@@ -1,0 +1,26 @@
+name: copper_player_cef
+description: Optional Windows/Linux WebView backend for copper_player, backed by CEF (webview_cef).
+version: 0.1.0
+resolution: workspace
+repository: https://github.com/chimunyamasenke/video_player
+# Path dependency on copper_player until the core package is published.
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  copper_player:
+    path: ../copper_player
+  webview_cef: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
