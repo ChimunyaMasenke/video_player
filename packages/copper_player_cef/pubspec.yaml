@@ -3,8 +3,6 @@ description: Optional Windows/Linux WebView backend for copper_player, backed by
 version: 0.1.0
 resolution: workspace
 repository: https://github.com/ChimunyaMasenke/video_player
-# Path dependency on copper_player until the core package is published.
-publish_to: none
 
 environment:
   sdk: ^3.11.0
@@ -13,8 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  copper_player:
-    path: ../copper_player
+  copper_player: ^0.1.0
   webview_cef: ^0.7.0
 
 dev_dependencies:
