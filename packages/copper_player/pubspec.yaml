@@ -2,7 +2,7 @@ name: copper_player
 description: A reusable Flutter media player with native (media_kit) and WebView playback for mobile and desktop.
 version: 0.1.0
 resolution: workspace
-repository: https://github.com/chimunyamasenke/video_player
+repository: https://github.com/ChimunyaMasenke/video_player
 
 environment:
   sdk: ^3.11.0

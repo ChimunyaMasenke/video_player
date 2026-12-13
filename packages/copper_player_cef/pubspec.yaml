@@ -2,7 +2,7 @@ name: copper_player_cef
 description: Optional Windows/Linux WebView backend for copper_player, backed by CEF (webview_cef).
 version: 0.1.0
 resolution: workspace
-repository: https://github.com/chimunyamasenke/video_player
+repository: https://github.com/ChimunyaMasenke/video_player
 # Path dependency on copper_player until the core package is published.
 publish_to: none
 
